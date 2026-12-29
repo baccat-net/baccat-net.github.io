@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"python3 -B render.py && python3 -B author.py && python3 -B probability.py && python3 -B payouts.py && python3 links.py"}}
