@@ -1,0 +1,63 @@
+.profile .wrap{width:100%;max-width:1240px;padding-inline:var(--pad)}
+.profile :is(div,li,figure,section,span,a,ul){min-width:0}
+.profile img{object-fit:contain}
+.profile main section{margin-block-start:var(--space)}
+.profile .crumb{padding-top:18px;margin-bottom:26px}
+.profile .portrait,.checklist>div,.topic,.story{display:grid;align-items:center;gap:var(--gap)}
+.portrait{grid-template-columns:65fr 35fr}
+.profile .role{color:var(--mint);font-size:1.18rem}
+.profile figure{text-align:center}
+.profile main img{margin:auto}
+.portrait figure{position:relative;isolation:isolate}
+.portrait figure:before{content:'';position:absolute;inset:auto 0 30px;z-index:-1;background:var(--peach);width:min(100%,340px);margin:auto;aspect-ratio:1;border-radius:50%}
+.profile .seated{width:226px}
+.profile figcaption{font-size:.875rem;margin-top:10px;color:#555348}
+.principle strong{box-shadow:inset 0 -.38em var(--peach)}
+.topic{grid-template-columns:minmax(0, 72fr) minmax(0, 28fr);row-gap:14px;border-top:1px solid var(--line);padding-block:30px}
+.topic:last-child{padding-bottom:0}
+.topic h3{margin:0}
+.topic figure{grid-column:2;grid-row:1/3;color:var(--mint);font-size:.94rem;line-height:1.55}
+.topic figure img{width:220px}
+.topic figcaption{text-wrap:balance}
+.profile .topic{align-items:start;padding-block:22px}
+.profile .topic:last-child{padding-bottom:0}
+.topic figure{align-self:center}
+.profile .notice{padding-block:var(--para) var(--space);font-size:.9375rem}
+.checklist>div{grid-template-columns:72fr 28fr;background:var(--peach);padding:30px}
+.profile ul{padding:0;list-style:none;margin:0}
+.checklist li{padding-left:22px;position:relative}
+.checklist li:before{content:'';position:absolute;left:1px;top:.6em;width:10px;height:5px;transform:rotate(-48deg);border:solid var(--mint);border-width:0 0 2px 2px}
+.checklist li+li{margin-top:18px}
+.profile .thinking{width:220px}
+.story{grid-template-columns:30fr 70fr;background:var(--peach);padding:32px}
+.story>div{grid-column:2;grid-row:1}
+.story .curious{width:202px;grid-area:1/1}
+.quotation{border-left:3px solid var(--green);padding-left:16px;color:var(--mint);font-weight:600}
+.profile main a:hover{background:var(--peach);text-decoration:underline}
+.profile .social{gap:12px}
+.profile footer{border-top:1px solid var(--line);margin-top:0;padding-top:36px}
+.profile footer img{width:108px}
+.profile header .wrap{min-height:76px}
+@media(max-width:1100px){.topic{grid-template-columns:70fr 30fr}}
+@media(max-width:1023px){
+ .profile .seated{width:170px}.profile .thinking{width:180px}.story .curious{width:164px}
+ .checklist>div,.story{padding:24px}.topic{padding-top:24px}
+ .profile header .wrap{min-height:68px}
+}
+@media(max-width:767px){
+ .profile .portrait,.profile .topic,.profile .checklist>div,.profile .story{grid-template-columns:1fr}
+ .profile .seated{width:126px}.profile .thinking{width:140px}.story .curious{width:140px}
+ .portrait figure:before{width:175px}
+ .profile .crumb{margin-bottom:16px;padding-top:8px}
+ .profile .role{font-size:1.0625rem}
+ .topic figure,.story>div,.story .curious{grid-area:auto}
+ .profile .topic{row-gap:14px;padding-block:20px}.topic figure{margin-top:6px}.topic figure img{width:162px}
+ .topic:last-child{padding-bottom:0}
+ .checklist>div,.story{padding:20px}
+ .profile footer.wrap>div:first-child{grid-template-columns:96px 1fr}
+ .profile footer img{width:96px}
+ .profile header .wrap{min-height:60px}
+}
+@media(min-width:321px) and (max-width:375px){.profile{--pad:20px}}
+.profile header .wrap>a{flex-shrink:0}
+@media(max-width:1024px){.profile header button{flex-shrink:0}}
